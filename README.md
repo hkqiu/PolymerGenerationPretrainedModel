@@ -10,7 +10,8 @@ The code for generating the raw data in the article is located in the **notebook
 The PolyTAO pre-trained model has been open-sourced on [HuggingFace](https://huggingface.co/hkqiu/PolymerGenerationPretrainedModel) and can be accessed and downloaded from that site. 
 
 **NOTE:** Other updates regarding PolyTAO and its applications, like *PolyTAO-BigSMILES*, *PolyTAO-Group-SELFIES* and *PolyTAO for mRNA carriers*, will also be released in this repo.
-**UPDATE:** *PolyTAO-Group-SELFIES* is now available via [HuggingFace](https://huggingface.co/hkqiu/PolyTAO_GroupSELFIES)
+
+**UPDATE:** *PolyTAO-Group-SELFIES* is now available via [HuggingFace](https://huggingface.co/hkqiu/PolyTAO_GroupSELFIES)!
 <img width="1090" height="502" alt="image" src="https://github.com/user-attachments/assets/e8010f90-dbd9-4d95-9fed-5221db3adad8" />
 
 If you find [this work](https://www.nature.com/articles/s41524-024-01466-5) helpful, please kindly cite this work :):
